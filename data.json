@@ -1,0 +1,14 @@
+[
+    {
+        "service": "water supply",
+        "contact": "water@smartcity.com"
+    },
+    {
+        "service": "electricity",
+        "contact": "power@smartcity.com"
+    },
+    {
+        "service": "road maintenance",
+        "contact": "roads@smartcity.com"
+    }
+]
